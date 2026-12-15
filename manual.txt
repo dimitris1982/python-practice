@@ -1,0 +1,3 @@
+git add .
+git commit -m "Solve exercise 01: Receipt calculation"
+git push
